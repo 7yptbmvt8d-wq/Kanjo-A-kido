@@ -70,6 +70,15 @@
       "date": "5 JUIN",
       "title": "Examen 1/2 Dan",
       "meta": "Dojo d'Orange"
+    },
+    {
+      "type": "featured",
+      "date": "05 MAI",
+      "title": "Ascension 2027",
+      "dates": "05 au 09 Mai 2027",
+      "desc": "Stage de l'Ascension avec Guillaume Colonge et Jean-François Fabre ",
+      "meta": "DOJO SANTA MARIA POGGIO",
+      "poster": "/assets/uploads/ascension.jpg"
     }
   ]
 }
