@@ -67,12 +67,6 @@
     },
     {
       "type": "featured",
-      "date": "5 JUIN",
-      "title": "Examen 1/2 Dan",
-      "meta": "Dojo d'Orange"
-    },
-    {
-      "type": "featured",
       "date": "05 MAI",
       "title": "Ascension 2027",
       "dates": "05 au 09 Mai 2027",
@@ -80,6 +74,12 @@
       "meta": "DOJO SANTA MARIA POGGIO",
       "poster": "/assets/uploads/ascension.jpg",
       "link": "https://www.helloasso.com/beta/associations/costa-verde-aikido/evenements/stage-de-l-ascension"
+    },
+    {
+      "type": "featured",
+      "date": "5 JUIN",
+      "title": "Examen 1/2 Dan",
+      "meta": "Dojo d'Orange"
     }
   ]
 }
